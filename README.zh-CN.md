@@ -128,4 +128,4 @@ python3 -B -X utf8 -m unittest discover -s tests -v
 
 ## 许可证
 
-[MIT License](LICENSE)
+[GNU GPL v3.0 (GPL-3.0-only)](LICENSE)

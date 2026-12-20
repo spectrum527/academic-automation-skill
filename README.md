@@ -128,4 +128,4 @@ Current work focuses on more reliable searches across databases, better filterin
 
 ## License
 
-[MIT License](LICENSE)
+[GNU GPL v3.0 (GPL-3.0-only)](LICENSE)

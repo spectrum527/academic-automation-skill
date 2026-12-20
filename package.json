@@ -1,5 +1,6 @@
 {
   "name": "academic-automation-browser-runtime",
+  "license": "GPL-3.0-only",
   "private": true,
   "description": "Optional, pinned browser transport for the academic-automation skill",
   "dependencies": {
